@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    color: #0b5563;
+}
+
+a {
+    color: #0b7a8a;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0b5563;
+    padding: 15px 20px;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #0b5563;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.box {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.form-box {
+    max-width: 500px;
+    margin: 0 auto 20px;
+}
+
+.rooms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.room {
+    flex: 1 1 200px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.room img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #0b7a8a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    margin-top: 10px;
+    font-family: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #0b5563;
+}
+
+.btn-red {
+    background-color: #c0392b;
+}
+
+.inline {
+    display: inline;
+}
+
+.success {
+    background-color: #e3f6e8;
+    color: #1e6b34;
+    padding: 10px;
+}
+
+.error {
+    background-color: #fde8e6;
+    color: #a12a1e;
+    padding: 10px 30px;
+}
+
+.error:empty {
+    display: none;
+}
+
+#slots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.slot {
+    display: inline-block;
+    margin: 0;
+    font-weight: normal;
+    padding: 6px 10px;
+    border: 1px solid #0b7a8a;
+    border-radius: 6px;
+}
+
+.booked {
+    color: #999;
+    border-color: #ccc;
+    text-decoration: line-through;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: right;
+}
+
+th {
+    background-color: #0b5563;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
